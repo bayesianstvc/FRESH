@@ -1,0 +1,38 @@
+FRESH Restricted Research and Peer Review License
+Version 1.0, 4 December 2026
+
+1. Scope and rights holders
+
+This license applies to original FRESH code, documentation, figures, and other materials made available under it in this repository ("Materials"). Each rights holder grants permission only for the rights it controls. Third-party materials retain their own terms and attribution. A reference to a dataset or an access credential does not grant rights to the underlying data. Applicable data access agreements must also be observed. All rights outside the express grant are reserved.
+
+2. Who may use the Materials and for what purpose
+
+The rights holders grant each authorized individual a limited, nonexclusive, nontransferable license, without a right to sublicense, for one of the following purposes:
+
+(a) Confidential peer review. An editor, reviewer, or reproducibility assessor granted access by or on behalf of the rights holders for the FRESH submission may evaluate that submission, check its methods and independently reproduce or challenge its findings. Permission lasts only for the assigned editorial task. An invitation for peer review grants no permission for a separate research project.
+
+(b) Independent noncommercial scientific research. An individual may use the Materials for a specific research project only with prior written authorization from the relevant rights holders identifying the recipient, project and authorized period. Every collaborator who needs access must have individual authorization.
+
+For the authorized purpose, the recipient may inspect the Materials, make the minimum working copies needed, execute the code and privately modify it to test the analysis. The same limits apply to working copies and modifications. The recipient must preserve copyright, license and attribution notices.
+
+3. Commercial uses prohibited
+
+No permission is granted for any use directed toward a commercial purpose or commercial advantage, whether direct or indirect, paid or unpaid. Prohibited uses include internal business research or evaluation, commercially sponsored or commissioned research, consulting, contract services, product development or validation, commercial model training or benchmarking, licensing, resale, and incorporating the Materials or their outputs into a commercial product, service, business decision or deliverable. These limits apply equally to academic, nonprofit, government and business users. Publication of results does not qualify an otherwise commercial project for permission.
+
+The peer-review grant covers the assigned scientific assessment and confidential editorial handling at the receiving journal, including a journal operated by a commercial publisher. It gives the publisher and its personnel no right to exploit the Materials for a product, service, database or other business purpose, or to publish the Materials. Publication rights for the manuscript itself are handled separately.
+
+4. Confidentiality and reporting
+
+Keep the Materials, credentials, working copies and unpublished results accessible only to the authorized recipient. Do not share access, redistribute, mirror, publicly archive, sublicense or upload the Materials or excerpts to third-party analysis, storage or AI services. Use a private local environment or an environment expressly approved by the rights holders.
+
+An authorized reviewer may communicate findings, criticisms and the minimum excerpts or outputs needed to document them to the handling editor and the authors through the journal's confidential editorial process. The reviewer may report a failed replication or an adverse finding without prior approval. This permission does not extend to a public review or public supplementary files.
+
+For separately authorized research, the recipient may publish independently written conclusions consistent with the written authorization, with appropriate scholarly citation, once the relevant information is public or cleared for disclosure. Reproducing or distributing covered code, figures, data or substantial excerpts requires separate written permission. Nothing here limits rights to use independently obtained public information or rights that applicable law does not permit the rights holders to restrict.
+
+5. End of permission
+
+Permission ends when the assigned review closes, the authorized period expires, or the recipient breaches these terms, whichever occurs first. Stop using the Materials and delete working copies and modifications under the recipient's control. A copy required by law or an applicable journal record-retention obligation may be retained under restricted access solely for that obligation and must be deleted when the obligation ends. Confidentiality and limits on onward disclosure continue for retained copies and unpublished confidential information.
+
+6. Warranty and liability
+
+The Materials are provided as available, without warranties of accuracy, fitness for a particular purpose or noninfringement. To the extent permitted by applicable law, the rights holders disclaim liability for loss arising from use of the Materials. No patent or trademark license is granted. For a permission request, contact the rights holders through the corresponding author or, during anonymous review, through the handling editor.
