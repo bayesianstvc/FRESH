@@ -1,0 +1,17 @@
+Urban floods in the counties of Guangxi, China, 2000 to 2022: example tables for FRESH
+
+guangxi-urban-flood-2000-2022.csv: one row per county and year. county: code of the county; lon, lat: a point inside the county (degrees);
+area_km2: area of the county; year; flood: 1 when an urban flood was recorded in the county in that year, else 0; rain_year_mm: annual
+precipitation (mm); rain_3day_share_pct: the largest three-day precipitation of the year as a share of the annual total (%);
+soil_moisture: mean soil moisture of the year (mm of water in the soil column). The three factors of a county are the means of the
+grid cells below, weighted by the share of each cell inside the county.
+
+guangxi-urban-flood-grid-2000-2022.csv: the grid of factors, one row per 0.05-degree cell of Guangxi and year, with the same columns
+lon, lat (centre of the cell), year and the three factors. Read it as the grid of factors to predict the probability of a flood on
+every cell in every year.
+
+Sources. Flood records: Urban Flood Inventory in China (Fu et al., Hydrology and Earth System Sciences 29, 767-783, 2025; data doi
+10.5281/zenodo.14000094, CC BY 4.0). Precipitation: CHIRPS v2.0 daily, 0.05 degrees (Funk et al., Scientific Data 2, 150066, 2015;
+Climate Hazards Center, UC Santa Barbara), read through the IRI Data Library. Soil moisture: CPC Soil Moisture, monthly, 0.5 degrees
+(Fan and van den Dool, Journal of Geophysical Research 109, D10102, 2004; NOAA CPC), read through the IRI Data Library onto the 0.05-degree grid by bilinear
+interpolation. County boundaries: standard map, review number GS(2024)0650.

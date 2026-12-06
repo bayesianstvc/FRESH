@@ -1,0 +1,69 @@
+cff-version: 1.2.0
+message: "When you use FRESH, or results made with it, please cite the paper it accompanies."
+title: "FRESH: Fine-resolution evaluation of spatial hazards"
+type: software
+version: "26.12.6"
+url: "https://github.com/bayesianstvc/FRESH"
+license-url: "https://github.com/bayesianstvc/FRESH/blob/main/LICENSE"
+keywords:
+  - hazard evaluation
+  - spatially varying coefficients
+  - spatiotemporal nonstationarity
+  - Bayesian geostatistics
+  - GeoSVC
+  - GeoSTVC
+authors:
+  - family-names: Tang
+    given-names: Zhangying
+  - family-names: Wang
+    given-names: Zhenyan
+  - family-names: Xie
+    given-names: Xiufeng
+  - family-names: Tang
+    given-names: Xianteng
+  - family-names: Zhu
+    given-names: Yuanyuan
+  - family-names: Huang
+    given-names: Xiao
+  - family-names: Song
+    given-names: Yongze
+  - family-names: Wang
+    given-names: Nan
+  - family-names: Xu
+    given-names: Chong
+  - family-names: Wang
+    given-names: Chengwu
+  - family-names: Wang
+    given-names: Zhoufeng
+  - family-names: Song
+    given-names: Chao
+preferred-citation:
+  type: unpublished
+  title: "FRESH: Fine-resolution evaluation of spatial hazards, from factor effects to occurrence, number, and size, in space and time"
+  year: 2026
+  notes: "Manuscript"
+  authors:
+    - family-names: Tang
+      given-names: Zhangying
+    - family-names: Wang
+      given-names: Zhenyan
+    - family-names: Xie
+      given-names: Xiufeng
+    - family-names: Tang
+      given-names: Xianteng
+    - family-names: Zhu
+      given-names: Yuanyuan
+    - family-names: Huang
+      given-names: Xiao
+    - family-names: Song
+      given-names: Yongze
+    - family-names: Wang
+      given-names: Nan
+    - family-names: Xu
+      given-names: Chong
+    - family-names: Wang
+      given-names: Chengwu
+    - family-names: Wang
+      given-names: Zhoufeng
+    - family-names: Song
+      given-names: Chao

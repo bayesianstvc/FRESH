@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: FRESH quick start / 快速上手
+    url: https://github.com/bayesianstvc/FRESH/blob/main/docs/quick-start.md
+    about: Ten minutes from download to your first maps. / 十分钟从下载到第一张地图。
+  - name: BSTVC family / BSTVC 家族
+    url: https://bayesianstvc.github.io/
+    about: The family of Bayesian spatiotemporally varying coefficient models that FRESH belongs to.

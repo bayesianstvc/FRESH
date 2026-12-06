@@ -1,0 +1,19 @@
+name: Ask a question / 提问
+description: How to prepare your data, read a result, or cite FRESH. / 怎样准备数据、怎样读结果、怎样引用。
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The [user manual](https://github.com/bayesianstvc/FRESH/blob/main/docs/user-manual.md) ([中文](https://github.com/bayesianstvc/FRESH/blob/main/docs/user-manual.zh-CN.md)) answers many questions; section 5 covers your own data.
+        用户手册第 5 节讲怎样准备自己的数据。
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question / 你的问题
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: What you have tried (optional) / 已经试过的（可选）

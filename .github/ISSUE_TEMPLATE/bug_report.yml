@@ -1,0 +1,45 @@
+name: Report a problem / 报告问题
+description: Something in FRESH does not work as the manual says. / FRESH 某处与手册说的不一样。
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting. A short, exact description helps most. You can write in English or Chinese.
+        感谢反馈。简短、准确的描述最有帮助，中英文都可以。
+  - type: input
+    id: version
+    attributes:
+      label: Version of FRESH / 程序版本
+      description: Help → About FRESH. / 帮助 → 关于 FRESH。
+      placeholder: "26.12.6"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options:
+        - Windows 11
+        - Windows 10
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did / 操作步骤
+      description: The case or your own tables, the choices on the Model page, the button you clicked. / 用的案例或自己的表、模型页的选择、点的按钮。
+    validations:
+      required: true
+  - type: textarea
+    id: seen
+    attributes:
+      label: What you saw / 看到的结果
+      description: The message shown, or a screenshot. / 页面上的提示，或截图。
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Your tables (optional) / 你的表（可选）
+      description: The header row and a few rows are often enough. Do not post data you may not share. / 表头和几行通常就够；不能公开的数据请不要贴。
