@@ -6,22 +6,7 @@
 
 <p align="center"><img src="../images/19-own-fine2.png" alt="教程的终点：某一年广西每个 0.05° 格子发生城市洪涝的概率" width="80%"></p>
 
-```mermaid
-flowchart LR
-  subgraph A["第一部分 · 做两张表（任意 GIS 软件）"]
-    direction TB
-    a1["1 · 问题与单元"] --> a2["2 · 公开数据"]
-    a2 --> a3["3 · 观测表"]
-    a2 --> a4["4 · 栅格因子表"]
-    a3 --> a5["5 · 检查"]
-    a4 --> a5
-  end
-  subgraph B["第二部分 · 在 FRESH 里运行"]
-    direction TB
-    b6["6 · 数据页"] --> b7["7 · 模型页"] --> b8["8 · 运行"] --> b9["9 · 读结果"] --> b10["10 · 保存"]
-  end
-  a5 --> b6
-```
+<p align="center"><img src="../images/flow-tutorial-zh.png" alt="十步。第一部分，用任意 GIS 软件做两张表：1 问题与单元，2 公开数据，3 观测表，4 栅格因子表，5 检查。第二部分，在 FRESH 里运行：6 数据页，7 模型页，8 运行，9 读结果，10 保存。" width="92%"></p>
 
 做好的表可以在 FRESH 首页“自己的数据”下载（**观测表**、**逐年栅格因子表**、**列说明与来源**），也放在 [examples/](../examples/)：可以拿来和你做的对照，也可以跳过第一部分，直接从第 6 步开始。
 

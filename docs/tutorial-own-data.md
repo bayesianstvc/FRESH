@@ -6,22 +6,7 @@ This tutorial builds a study of your own and runs it in FRESH, step by step. The
 
 <p align="center"><img src="../images/19-own-fine2.png" alt="Where this tutorial ends: the probability of an urban flood on every 0.05-degree cell of Guangxi in one year" width="80%"></p>
 
-```mermaid
-flowchart LR
-  subgraph A["Part A · build the tables (any GIS)"]
-    direction TB
-    a1["1 · question and unit"] --> a2["2 · open data"]
-    a2 --> a3["3 · table of observations"]
-    a2 --> a4["4 · grid of factors"]
-    a3 --> a5["5 · check"]
-    a4 --> a5
-  end
-  subgraph B["Part B · run them in FRESH"]
-    direction TB
-    b6["6 · Data page"] --> b7["7 · Model page"] --> b8["8 · Run"] --> b9["9 · read the results"] --> b10["10 · save"]
-  end
-  a5 --> b6
-```
+<p align="center"><img src="../images/flow-tutorial.png" alt="The ten steps. Part A, build the two tables in any GIS: 1 question and unit, 2 open data, 3 table of observations, 4 grid of factors, 5 check. Part B, run them in FRESH: 6 Data page, 7 Model page, 8 Run, 9 read the results, 10 save." width="92%"></p>
 
 The finished tables can be downloaded on the first page of FRESH, under *Your own data* (**observations**, **grid of factors, every year**, **columns and sources**), and from [examples/](../examples/): compare yours with them, or skip Part A and start at step 6.
 

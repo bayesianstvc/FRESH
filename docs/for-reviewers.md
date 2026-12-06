@@ -6,10 +6,7 @@ The FRESH paper proposes a framework; this program puts it to work. Its purpose 
 
 ## Ten minutes with the paper
 
-```mermaid
-flowchart LR
-  A["Install<br/>2 min"] --> B["Open the saved results<br/>1 click per case"] --> C["Read the four views<br/>Observed · Fine 1 · Fine 2 · Contribution"] --> D["Run the analysis now<br/>refit on your computer"] --> E["Your own data<br/>the Guangxi tutorial, about 45 s"]
-```
+<p align="center"><img src="../images/flow-reviewers.png" alt="Install (2 min), open the saved results (1 click per case), read the four views (Observed, Fine 1, Fine 2, Contribution), run the analysis now (refit on your computer), your own data (the Guangxi tutorial, about 45 s)." width="100%"></p>
 
 1. **Install** `FRESH-Setup-26.12.6.exe` from the [latest release](https://github.com/bayesianstvc/FRESH/releases/latest) (Windows 10 or 11, 64-bit; nothing else to install).
 2. On the first page choose **Landslides triggered by the 2008 Wenchuan earthquake** or **Summer heatwaves in the Yangtze River Basin**, then **Open the saved results**: the results of the paper appear at once.
