@@ -1,0 +1,47 @@
+FRESH - License for academic use
+Identifier: LicenseRef-BSTVC-Academic-1.0
+Date: 2026-12-04
+
+FRESH (Fine-Resolution Evaluation of Spatial Hazards) is a desktop program for the fine-resolution evaluation of
+spatial hazards, a product of the BSTVC project.
+Copyright (c) 2026 the BSTVC authors. All rights reserved.
+
+1. Free academic use
+   You may install and use FRESH free of charge for academic research and teaching, including analyses that
+   lead to publications, theses and course work, reproducing published results, and peer review.
+
+2. Not covered by this license
+   Commercial use, redistribution of the program (alone or as part of another product), and access to its
+   protected implementation are not covered and need written permission from the copyright holder.
+   Contact: bstvc.research@gmail.com
+
+3. Your data and results
+   You keep all rights to your own data and to the results you produce with the program.
+
+4. Built-in case data
+   The two built-in cases (landslides triggered by the 2008 Wenchuan earthquake; summer heat waves in the
+   Yangtze River basin) and the small example table are provided for peer review, for reproducing the results
+   of the FRESH paper and for trying the program. The public data they are derived from remain under the terms
+   of their sources, which are listed in the paper and in the guide of the program.
+
+5. Citation
+   Please cite the FRESH paper (see the guide of the program) when you publish results obtained with FRESH.
+
+6. No warranty
+   The program is provided "as is", without warranty of any kind. The authors are not liable for any damage
+   arising from its use.
+
+7. Reverse engineering and technical protection
+   You may not reverse engineer, decompile or disassemble the program, circumvent or remove its technical
+   protection, or use the program or the internals of its outputs to build a competing product, except to the
+   extent that mandatory law expressly permits it.
+
+Third-party components keep their own licenses; see THIRD-PARTY-NOTICES.json and the license files in the
+installation folder.
+
+---
+中文说明：学术研究与教学免费使用（含复现已发表结果与同行评审）；商业使用、再分发与接触受保护实现需书面许可
+（联系 bstvc.research@gmail.com）；用户数据与结果归用户；两个内置案例与示例小表供同行评审、复现论文结果和试用
+程序，其所依据的公开数据仍按各自来源的条款使用（来源见论文与程序内指南）；发表成果请引用 FRESH 论文；程序按现状
+提供，不作担保；不得对程序进行逆向工程、反编译或反汇编，不得规避或移除其技术保护措施，也不得利用程序或其输出的
+内部实现开发竞争产品，适用的强制性法律另有规定的除外。

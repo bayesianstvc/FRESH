@@ -14,6 +14,7 @@
   <a href="docs/quick-start.md"><b>Quick start</b></a> &nbsp;·&nbsp;
   <a href="docs/user-manual.md"><b>User manual</b></a> &nbsp;·&nbsp;
   <a href="docs/tutorial-own-data.md"><b>Tutorial: your own data</b></a> &nbsp;·&nbsp;
+  <a href="docs/ai-assistant.md"><b>With an AI assistant</b></a> &nbsp;·&nbsp;
   <a href="docs/for-reviewers.md"><b>For reviewers</b></a> &nbsp;·&nbsp;
   <a href="#citing-fresh"><b>Cite</b></a> &nbsp;·&nbsp;
   <a href="README.zh-CN.md"><b>中文</b></a>
@@ -26,6 +27,8 @@
 No programming is needed. The two cases of the FRESH paper are built in with their results, they can be refitted on your own computer, and the same steps run on your own data.
 
 > **Editors and reviewers:** ten minutes from download to every result of the paper, then a refit on your own computer. The saved results equal the result tables of the paper in all 63 checks, and about 500 automated checks pass for this release. **[Start here](docs/for-reviewers.md)**
+
+> **New: let your AI assistant run FRESH.** Give it your files as they are. It installs FRESH, cleans, matches and checks the data, operates the program, and writes the report. **[How it works](docs/ai-assistant.md)**
 
 <table>
 <tr>
@@ -98,6 +101,12 @@ Details, updates, and removal: [User manual, section 2](docs/user-manual.md#2-in
 4. Read the new results in the four views and click **Save all results**.
 
 The full walk-through, with pictures: [Quick start](docs/quick-start.md).
+
+## Let your AI assistant do it
+
+<p align="center"><a href="docs/ai-assistant.md"><img src="images/ai-flow.png" alt="Your files as they are; the assistant cleans, matches and checks them; FRESH computes on your computer; you get a report with maps and tables" width="96%"></a></p>
+
+Tell an assistant that can run commands on your Windows computer: *"Install the skill in https://github.com/bayesianstvc/FRESH/tree/main/skills/fresh-hazard for me"*, then *"Use FRESH to analyze the data in D:\floods"*. You confirm one plan and get a finished report. FRESH does the computing on your computer, and every number of the report is compared with the files it saved. [Guide for every assistant](docs/ai-assistant.md).
 
 ## Your own data
 

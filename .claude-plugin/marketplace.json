@@ -1,0 +1,21 @@
+{
+  "name": "fresh",
+  "owner": {
+    "name": "The BSTVC authors"
+  },
+  "metadata": {
+    "description": "Fine-resolution evaluation of spatial hazards with FRESH",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "fresh-hazard",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/fresh-hazard"
+      ],
+      "description": "From raw hazard data to a finished FRESH analysis: installs the program, prepares and checks the data, runs it, explains the results."
+    }
+  ]
+}

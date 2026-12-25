@@ -13,6 +13,7 @@
   <a href="docs/quick-start.zh-CN.md"><b>快速上手</b></a> &nbsp;·&nbsp;
   <a href="docs/user-manual.zh-CN.md"><b>用户手册</b></a> &nbsp;·&nbsp;
   <a href="docs/tutorial-own-data.zh-CN.md"><b>教程：自己的数据</b></a> &nbsp;·&nbsp;
+  <a href="docs/ai-assistant.zh-CN.md"><b>用 AI 助手</b></a> &nbsp;·&nbsp;
   <a href="docs/for-reviewers.zh-CN.md"><b>写给审稿人</b></a> &nbsp;·&nbsp;
   <a href="README.md"><b>English</b></a>
 </p>
@@ -24,6 +25,8 @@
 不需要编程。论文的两个案例连同结果内置在程序里，可在自己的电脑上重新拟合；同样的步骤也能用于你自己的数据。
 
 > **编辑与审稿人：** 从下载到看到论文的每一个结果只要十分钟，随后可在自己的电脑上重新拟合。已算好的结果与论文结果表 63 项核对全部相等，本版约 500 项自动检查全部通过。**[从这里开始](docs/for-reviewers.zh-CN.md)**
+
+> **新功能：让 AI 助手替你用 FRESH。** 把手里的文件原样给它，它会装好 FRESH，清理、匹配、检查数据，自动操作软件，写出报告。**[看看怎么用](docs/ai-assistant.zh-CN.md)**
 
 <table>
 <tr>
@@ -68,6 +71,12 @@
 3. 从开始菜单或桌面打开 **FRESH**，选一个案例，点“打开已算好的结果”。
 
 详细步骤见[快速上手](docs/quick-start.zh-CN.md)。
+
+## 让 AI 助手替你做
+
+<p align="center"><a href="docs/ai-assistant.zh-CN.md"><img src="images/ai-flow.zh-CN.png" alt="原始文件；助手清理、匹配、检查；FRESH 在你的电脑上计算；得到带地图和表格的报告" width="96%"></a></p>
+
+对一个能在你 Windows 电脑上执行命令的 AI 助手说：“帮我安装这个技能包：https://github.com/bayesianstvc/FRESH/tree/main/skills/fresh-hazard”，再说：“用 FRESH 分析 D:\洪涝数据 里的数据”。你确认一次计划，就能拿到完整报告。计算由 FRESH 在你的电脑上完成，报告里的每个数都与它保存的文件核对。[各种助手的用法](docs/ai-assistant.zh-CN.md)。
 
 ## 你自己的数据
 
