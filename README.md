@@ -106,7 +106,7 @@ The full walk-through, with pictures: [Quick start](docs/quick-start.md).
 
 <p align="center"><a href="docs/ai-assistant.md"><img src="images/ai-flow.png" alt="Your files as they are; the assistant cleans, matches and checks them; FRESH computes on your computer; you get a report with maps and tables" width="96%"></a></p>
 
-Tell an assistant that can run commands on your Windows computer: *"Install the skill in https://github.com/bayesianstvc/FRESH/tree/main/skills/fresh-hazard for me"*, then *"Use FRESH to analyze the data in D:\floods"*. You confirm one plan and get a finished report. FRESH does the computing on your computer, and every number of the report is compared with the files it saved. [Guide for every assistant](docs/ai-assistant.md).
+Tell an assistant that can run commands on your Windows computer: *"Install the skill in https://github.com/bayesianstvc/FRESH/tree/main/skills/fresh-hazard for me"*, then *"Use FRESH to analyze the data in D:\floods"*. You confirm one plan and get a finished report. FRESH does the computing on your computer, and every number of the report is compared with the files it saved. [Guide for every assistant](docs/ai-assistant.md) · [Full manual](docs/ai-manual.md).
 
 ## Your own data
 

@@ -76,7 +76,7 @@
 
 <p align="center"><a href="docs/ai-assistant.zh-CN.md"><img src="images/ai-flow.zh-CN.png" alt="原始文件；助手清理、匹配、检查；FRESH 在你的电脑上计算；得到带地图和表格的报告" width="96%"></a></p>
 
-对一个能在你 Windows 电脑上执行命令的 AI 助手说：“帮我安装这个技能包：https://github.com/bayesianstvc/FRESH/tree/main/skills/fresh-hazard”，再说：“用 FRESH 分析 D:\洪涝数据 里的数据”。你确认一次计划，就能拿到完整报告。计算由 FRESH 在你的电脑上完成，报告里的每个数都与它保存的文件核对。[各种助手的用法](docs/ai-assistant.zh-CN.md)。
+对一个能在你 Windows 电脑上执行命令的 AI 助手说：“帮我安装这个技能包：https://github.com/bayesianstvc/FRESH/tree/main/skills/fresh-hazard”，再说：“用 FRESH 分析 D:\洪涝数据 里的数据”。你确认一次计划，就能拿到完整报告。计算由 FRESH 在你的电脑上完成，报告里的每个数都与它保存的文件核对。[各种助手的用法](docs/ai-assistant.zh-CN.md) · [完整手册](docs/ai-manual.zh-CN.md)。
 
 ## 你自己的数据
 

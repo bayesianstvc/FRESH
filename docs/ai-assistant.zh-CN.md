@@ -1,6 +1,6 @@
 # 让 AI 助手替你用 FRESH
 
-[English](ai-assistant.md) · [快速上手](quick-start.zh-CN.md) · [用户手册](user-manual.zh-CN.md)
+[English](ai-assistant.md) · **[完整手册](ai-manual.zh-CN.md)** · [快速上手](quick-start.zh-CN.md) · [用户手册](user-manual.zh-CN.md)
 
 **你只要给数据，剩下的交给你的 AI 助手**：装好 FRESH，把你的文件整理成 FRESH 能读的表，逐项检查，自动操作软件，保存结果，用留出的数据检验准确度，最后写出一份带地图的报告。不用编程，也不用自己点。
 
@@ -22,7 +22,7 @@
 
 > 用 FRESH 分析 D:\洪涝数据 里的数据，看看哪些因素重要、哪里最危险。
 
-它先给你看一份计划，你确认一次。随后 FRESH 的窗口会打开并自己工作，你可以继续做别的事，只是不要关掉它。最后你得到 `report.html`（需要的话还有 Word 版），以及全部表格和图。
+它先给你看一份计划，你确认一次（[确认时看哪五点](ai-manual.zh-CN.md#4-怎么说会发生什么)）。随后 FRESH 的窗口会打开并自己工作，你可以继续做别的事，只是不要关掉它。最后你得到 `report.html`（需要的话还有 Word 版），以及全部表格和图。
 
 ## 你会拿到什么
 
@@ -42,7 +42,7 @@
 ## 数字为什么可信
 
 - **计算的是 FRESH，不是 AI。** 助手按的就是你自己会按的那些按钮；报告里的每个数都与 FRESH 保存的文件核对，文字里出现结果中没有的数，报告就不生成。
-- **按软件自己的规则检查数据。** 在 900 多张随机生成的表上，技能包的检查与 FRESH 程序的判断每次都一致。
+- **按软件自己的规则检查数据。** 在 2,750 张随机生成的表上，技能包的检查与 FRESH 程序的判断每次都一致。
 - **用没见过的数据检验。** FRESH 在没看过的五分之一地点上做预测，再与实际对照。
 - **处处可查**：从原始文件到分析表的每一步、任务文件、日志、每张图背后的表，都留着。
 
@@ -72,4 +72,4 @@ FRESH 在你的电脑上计算，不向外发送任何内容。助手读进对�
 | Qoder、通义灵码 | `.qoder\skills\`（国内版 `.qoder-cn\skills\`）、`.lingma\skills\` |
 | 有“上传技能”按钮的助手 | [fresh-hazard.zip](https://github.com/bayesianstvc/FRESH/raw/main/skills/fresh-hazard.zip) |
 
-有问题请[提交 issue](https://github.com/bayesianstvc/FRESH/issues/new/choose)。
+怎么读懂报告、怎么接着问、出了问题怎么办，见[完整手册](ai-manual.zh-CN.md)。仍有问题请[提交 issue](https://github.com/bayesianstvc/FRESH/issues/new/choose)。
