@@ -1,156 +1,102 @@
 <p align="center">
-  <img src="images/banner.png" alt="FRESH: fine-resolution evaluation of spatial hazards, from factor effects to occurrence, number, and size, in space and time" width="100%">
+  <a href="README.zh-CN.md"><b>中文</b></a> ·
+  <a href="https://github.com/bayesianstvc/FRESH/releases/latest"><b>Download for Windows</b></a> ·
+  <a href="docs/quick-start.md">Quick start</a> ·
+  <a href="#your-own-data">Your data</a> ·
+  <a href="#let-your-ai-assistant-do-it">AI assistant</a> ·
+  <a href="docs/for-reviewers.md">For reviewers</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/bayesianstvc/FRESH/releases/latest"><img alt="Download for Windows" src="https://img.shields.io/badge/download-Windows%2010%20%7C%2011-0B5E91?style=for-the-badge&logo=windows&logoColor=white"></a>
-  <a href="https://github.com/bayesianstvc/FRESH/releases/latest"><img alt="Version 26.12.6" src="https://img.shields.io/badge/version-26.12.6-1B2A41?style=for-the-badge"></a>
-  <a href="docs/for-reviewers.md#the-numbers-are-the-papers-numbers"><img alt="Saved results equal the paper in 63 of 63 checks" src="https://img.shields.io/badge/paper%20checks-63%2F63%20equal-2E7D32?style=for-the-badge"></a>
-  <a href="LICENSE"><img alt="Free for academic research" src="https://img.shields.io/badge/license-free%20for%20academic%20research-27B8A5?style=for-the-badge"></a>
-  <a href="#citing-fresh"><img alt="Cite the paper" src="https://img.shields.io/badge/cite-the%20FRESH%20paper-8E1B5A?style=for-the-badge"></a>
+  <img src="images/banner.png" alt="FRESH, fine-resolution evaluation of spatial hazards. The Yangtze case maps heatwave probability from 471 observed cells to 47,100 fine grid cells." width="100%">
 </p>
 
-<p align="center">
-  <a href="docs/quick-start.md"><b>Quick start</b></a> &nbsp;·&nbsp;
-  <a href="docs/user-manual.md"><b>User manual</b></a> &nbsp;·&nbsp;
-  <a href="docs/tutorial-own-data.md"><b>Tutorial: your own data</b></a> &nbsp;·&nbsp;
-  <a href="docs/ai-assistant.md"><b>With an AI assistant</b></a> &nbsp;·&nbsp;
-  <a href="docs/for-reviewers.md"><b>For reviewers</b></a> &nbsp;·&nbsp;
-  <a href="#citing-fresh"><b>Cite</b></a> &nbsp;·&nbsp;
-  <a href="README.zh-CN.md"><b>中文</b></a>
-</p>
+**FRESH** maps **where hazards occur, how often they occur and how large they are**. Use a table of observations to see how the relationship between a hazard and factors such as rainfall or terrain varies across places and years. The Windows app is free for academic research and teaching.
 
----
-
-**FRESH** is a general geospatial framework for the fine-resolution evaluation of spatial hazards over a whole region, and a free desktop program that puts it to work. From a table of hazard records, FRESH answers three successive questions within one framework: **whether** events occur, **how many**, and **how large**. It returns, on a grid finer than the record, the effect of every influencing factor (**Fine 1**), the predicted hazard (**Fine 2**), and the contribution of every factor, through space and through time.
-
-No programming is needed. The two cases of the FRESH paper are built in with their results, they can be refitted on your own computer, and the same steps run on your own data.
-
-> **Editors and reviewers:** ten minutes from download to every result of the paper, then a refit on your own computer. The saved results equal the result tables of the paper in all 63 checks, and about 500 automated checks pass for this release. **[Start here](docs/for-reviewers.md)**
-
-> **New: let your AI assistant run FRESH.** Give it your files as they are. It installs FRESH, cleans, matches and checks the data, operates the program, and writes the report. **[How it works](docs/ai-assistant.md)**
-
-<table>
-<tr>
-<td width="33%" align="center"><img src="images/05-fine1-wenchuan.png" alt="Fine 1: coefficient surface of distance to fault"><br><sub><b>Fine 1</b>: where a factor acts. Coefficient of distance to fault for the area covered by the 2008 Wenchuan landslides, on 274,992 grid cells.</sub></td>
-<td width="33%" align="center"><img src="images/06-fine2-wenchuan.png" alt="Fine 2: predicted covered fraction"><br><sub><b>Fine 2</b>: the hazard itself. Predicted fraction of every 109 m × 132 m cell covered by landslides.</sub></td>
-<td width="33%" align="center"><img src="images/09-fine2-yangtze.png" alt="Fine 2: predicted heatwave occurrence in summer 2013"><br><sub><b>In space and time</b>: probability of a hot spell on 47,100 cells of 0.05° in the Yangtze River Basin, summer 2013.</sub></td>
-</tr>
-</table>
-
-<p align="center">
-  <img src="images/demo.gif" alt="FRESH in 40 seconds: the first page, the saved results of the Wenchuan case, the summers of the Yangtze case, and your own tables with a grid of factors" width="92%"><br>
-  <sub>Forty seconds in FRESH: the saved results of the paper open at once, the Yangtze case moves through its summers, and your own tables give a prediction on every grid cell.</sub>
-</p>
-
-## Why FRESH
-
-| | |
-|---|---|
-| **Three questions, one framework** | Occurrence (0 or 1), number (a count), and size (a fraction or a positive amount) share one exposure-based denominator, so the three answers are read together. |
-| **A coefficient map for every factor** | In GeoSVC every factor has a coefficient that is a continuous surface in space; GeoSTVC, the new model of the paper, adds year deviations for data recorded over many years. The program picks GeoSTVC as soon as your observations carry a year. |
-| **Fine resolution from coarse records** | Records on slope units, counties, or half-degree cells become maps on a grid finer than the record: about one hundred grid cells per observation unit in the two cases of the paper. |
-| **Contribution of every factor** | The share of every factor in each response, with 50% and 95% credible intervals, split into a part through space and a part through time. |
-| **Results you can take with you** | One button saves every figure and table, with a README that describes every column and says how each coefficient and each prediction is recomputed from the tables. |
-| **Runs on an ordinary computer** | A Windows installer, no other software to install. The quick try of a built-in case completes in about two minutes on a computer with 8 logical processors and 16 GB of memory. English and Chinese interface. |
-
-## From the paper to your computer
-
-The program contains the two cases of the paper, each with its saved results: the maps, predictions, and contributions printed in the paper. A new run fits the same model again on your computer.
-
-| | Landslides of the 2008 Wenchuan earthquake | Summer heatwaves in the Yangtze River Basin |
-|---|---|---|
-| Model | GeoSVC (spatial) | GeoSTVC (spatiotemporal) |
-| Record | 55,613 landslides on 1,807 slope units | 21,200 hot spells on 471 half-degree cells over 44 summers |
-| Responses | occurrence, number, covered fraction | occurrence, number, heat of a spell |
-| Fine grid | 274,992 cells of 109 m × 132 m | 0.05°, every summer |
-| A finding | distance to fault contributes 16.5% to the area covered by landslides against 4.8% to occurrence | soil water and rain together contribute 26.4% to the heat of a spell against 16.7% for elevation |
-
-<p align="center">
-  <img src="images/07-contribution-wenchuan.png" alt="Contribution of every factor to the covered fraction, Wenchuan" width="49%">
-  <img src="images/11-contribution-yangtze.png" alt="Contribution of every factor to heatwave occurrence through space and through time, Yangtze" width="49%">
-</p>
-<p align="center"><sub>Contribution of every factor, with 50% and 95% credible intervals. Left: area covered by the Wenchuan landslides. Right: occurrence of hot spells in the Yangtze River Basin, through space (coefficient surfaces) and through time (year deviations).</sub></p>
-
-## Four steps
-
-<table>
-<tr>
-<td width="50%"><img src="images/02-data-wenchuan.png" alt="Data page"><br><b>1 · Data</b>: choose a case of the paper or read your own table; the observations appear as a map.</td>
-<td width="50%"><img src="images/03-model-wenchuan.png" alt="Model page"><br><b>2 · Model</b>: the quick try with three leading factors, or all factors as in the paper; choose the threads for computing.</td>
-</tr>
-<tr>
-<td><img src="images/14-own-run.png" alt="Run page"><br><b>3 · Run</b>: every stage with its time; the analysis runs in the background.</td>
-<td><img src="images/04-results-wenchuan.png" alt="Results page"><br><b>4 · Results</b>: Observed, Fine 1, Fine 2, and the contribution of every factor; save everything with one button.</td>
-</tr>
-</table>
-
-## Install
-
-1. Download the installer from the [latest release](https://github.com/bayesianstvc/FRESH/releases/latest) (Windows 10 or 11, 64-bit).
-2. Run it and keep the proposed folders, or choose a working folder whose path uses English letters and digits, without spaces, at most 60 characters.
-3. Start **FRESH** from the Start menu. At every start the program checks its own files, then opens the first page.
-
-Details, updates, and removal: [User manual, section 2](docs/user-manual.md#2-install-and-start).
+**Start with the Wenchuan landslide case.** The data and results are built in. No coding is required. To work from raw files with an assistant, [jump to the skill](#let-your-ai-assistant-do-it).
 
 ## Quick start
 
-1. On the **Data** page choose *Landslides triggered by the 2008 Wenchuan earthquake*.
-2. Click **Open the saved results**: the results of the paper appear at once.
-3. Go to **Model**, keep *Quick try: three leading factors*, and click **Run**.
-4. Read the new results in the four views and click **Save all results**.
+1. **Install FRESH.** Under **Assets** in the [latest release](https://github.com/bayesianstvc/FRESH/releases/latest), choose [FRESH-Setup-26.12.6.exe](https://github.com/bayesianstvc/FRESH/releases/download/v26.12.6/FRESH-Setup-26.12.6.exe) (about 792 MiB, 64-bit Windows 10 or 11). Keep the default folders and open **FRESH**. Switch languages in the upper right.
+2. **Open your first map.** On the **Data** page, choose **Landslides triggered by the 2008 Wenchuan earthquake**. Click **Open the saved results** and select **Covered fraction**. The maps open without fitting a model.
+3. **Try a new run (optional).** Go to **Model**, keep **Quick try: three leading factors** and click **Run**. When the results appear, click **Save all results**. The ZIP contains the figures, tables and a `README.txt` explaining each column.
 
-The full walk-through, with pictures: [Quick start](docs/quick-start.md).
+[Watch the 40-second demo](images/demo.gif) · [Follow the illustrated guide](docs/quick-start.md) · [Installation help](docs/user-manual.md#2-install-and-start) · [Installer checksum](https://github.com/bayesianstvc/FRESH/releases/download/v26.12.6/SHA256SUMS.txt)
 
-## Let your AI assistant do it
+## One landslide case, three maps
 
-<p align="center"><a href="docs/ai-assistant.md"><img src="images/ai-flow.png" alt="Your files as they are; the assistant cleans, matches and checks them; FRESH computes on your computer; you get a report with maps and tables" width="96%"></a></p>
+The Wenchuan inventory records 55,613 landslides across 1,807 slope units. Open the saved results and select **Covered fraction** to compare these three views. Click any map to enlarge it.
 
-Tell an assistant that can run commands on your Windows computer: *"Install the skill in https://github.com/bayesianstvc/FRESH/tree/main/skills/fresh-hazard for me"*, then *"Use FRESH to analyze the data in D:\floods"*. You confirm one plan and get a finished report. FRESH does the computing on your computer, and every number of the report is compared with the files it saved. [Guide for every assistant](docs/ai-assistant.md) · [Full manual](docs/ai-manual.md).
+| Observed | Fine 1 · Factor effects | Fine 2 · Predicted hazard |
+|:---:|:---:|:---:|
+| [![Observed landslide coverage by slope unit](images/07b-observed-wenchuan.png)](images/07b-observed-wenchuan.png) | [![Local coefficient of distance to fault, negative in blue and positive in red](images/05-fine1-wenchuan.png)](images/05-fine1-wenchuan.png) | [![Predicted landslide coverage in each grid cell](images/06-fine2-wenchuan.png)](images/06-fine2-wenchuan.png) |
+| What fraction of each slope unit did landslides cover? | Where does coverage decrease with distance from a fault? | What is the predicted coverage in each grid cell? |
+
+**Read the colors with the legends.** The left map shows observations by slope unit and the right map shows predictions for 109 m × 132 m cells. Darker blue means greater coverage on both maps, but their scales differ. In the middle, blue marks a negative association. In those areas, the model estimates less coverage farther from the fault, holding other factors constant.
+
+Open **Contribution and summary** and switch responses. In the full model from the paper, distance to fault contributes **16.5%** for covered fraction and **4.8%** for occurrence. [Reading maps and credible intervals](docs/user-manual.md#6-reading-the-results)
 
 ## Your own data
 
-<img src="images/13-own-model.png" alt="Model page with own data" align="right" width="46%">
+**Practice with the two Guangxi flood tables first.** Download them under **Your own data** in FRESH or from [examples](examples/). Follow [step 5 of the quick start](docs/quick-start.md#5--your-own-data-in-five-minutes) to map annual flood probabilities using records from 111 counties in 2000–2022.
 
-FRESH reads a CSV table with one row per observation, a point or a unit:
-
-- two coordinate columns (longitude and latitude, or meters, or kilometers);
-- up to three responses: **whether** (0 or 1), **how many** (a count), **how large** (a fraction from 0 to 1, or a positive amount);
-- the influencing factors, one numeric column each;
-- the area of the unit in km<sup>2</sup>, when the units differ in size;
-- a column of years, when the observations are recorded over time (GeoSTVC).
-
-A second table of gridded factors is optional: with it, FRESH predicts the hazard on your grid. Without it, the program lays a grid over your area and maps the coefficients.
-
-**[Tutorial: your own data, from open sources to maps](docs/tutorial-own-data.md).** Ten steps build a real study yourself and run it: urban floods in the 111 counties of Guangxi, 2000 to 2022, from open flood records, rainfall, and soil moisture, ending with the flood probability on every 0.05° cell in every year. The finished tables can be downloaded on the first page of the program and from [examples/](examples/), with three synthetic tables that show the formats; all rules on the tables are in [User manual, section 5](docs/user-manual.md#5-your-own-data).
-
-<br clear="right">
-
-## What you get
-
-| View | What it shows |
+| What you want to do | What to prepare |
 |---|---|
-| **Observed** | the record, drawn in the frame of the grid |
-| **Fine 1: factor effects** | the coefficient surface of every factor on the grid; with years, its deviation in every year |
-| **Fine 2: predicted hazard** | the response predicted cell by cell, every year for GeoSTVC |
-| **Contribution and summary** | the share of every factor and of the residual, with 50% and 95% credible intervals; the fixed terms and the model |
+| Map factor effects | One [observations CSV](examples/guangxi-urban-flood-2000-2022.csv). Give each location or unit a row with two coordinates, one to three responses and at least one numeric factor. Add area in km<sup>2</sup> if units differ in size. |
+| Predict on a finer grid | Add a [grid of factors](examples/guangxi-urban-flood-grid-2000-2022.csv) with one row per cell. Match the coordinate and factor column names to the observations. |
+| Compare years | Use one observation per location and year. For annual predictions, give each grid cell a row per year and use the same year column name in both files. |
 
-Under every map the page counts the grid cells that carry a value, and gives the reason for those that do not. The saved file holds every figure, every table, and a README for every column; numbers are written to read back as the same numbers.
+**Enter zero only when you know no event occurred.** Keep missing observations distinct from confirmed zeros. If you use random background points for comparison, interpret the map as relative susceptibility. Estimating annual probabilities requires a record of where and when observations were made, including years without events.
+
+[Ten steps from open data to maps](docs/tutorial-own-data.md) · [CSV format and checks](docs/user-manual.md#5-your-own-data) · [Guangxi data sources](examples/guangxi-urban-flood-2000-2022.txt)
+
+## Let your AI assistant do it
+
+Working with spreadsheets, county boundaries or rainfall rasters? The [`fresh-hazard` skill](https://github.com/bayesianstvc/FRESH/tree/main/skills/fresh-hazard) helps an assistant prepare the tables, operate FRESH and write a report. The assistant needs permission to read and write files and run commands on your Windows computer.
+
+<p align="center"><a href="docs/ai-assistant.md"><img src="images/ai-flow.png" alt="The assistant prepares and checks your files, FRESH computes locally, and you receive a report with maps and tables" width="100%"></a></p>
+
+1. Save the [FRESH installer](https://github.com/bayesianstvc/FRESH/releases/latest) in Downloads. Skip this step if FRESH is already installed.
+2. Download [fresh-hazard-setup.zip](https://github.com/bayesianstvc/FRESH/raw/main/skills/fresh-hazard-setup.zip), extract it, double-click `Install.cmd` and reopen the assistant. Alternatively, send it this request.
+
+> Please install the fresh-hazard skill from this folder.<br>
+> <https://github.com/bayesianstvc/FRESH/tree/main/skills/fresh-hazard>
+
+3. Replace the sample path with your data folder and send the request below. [Check five details in the plan](docs/ai-manual.md#4-what-to-say-what-happens) before you approve the run.
+
+```text
+Use FRESH on the files in D:\floods.
+Where are floods more likely?
+Where does rainfall matter most?
+Explain how you will treat years
+with no records before you start.
+```
+
+Leave the FRESH window open while it runs. Open `report.html` to see the maps, factor contributions and prediction scores for locations held out of the analysis. You can also ask for a Word copy.
+
+**Data privacy.** FRESH computes on your computer. Content the assistant reads into the conversation may reach its provider. For sensitive work, check what you may share or use the desktop program directly.
+
+[One-page guide](docs/ai-assistant.md) · [Full skill manual](docs/ai-manual.md) · [Sample report](images/ai-report.png) · [Troubleshooting](docs/ai-manual.md#7-when-something-goes-wrong)
+
+## Reproduce the paper
+
+Choose a case on the **Data** page and click **Open the saved results** to see the values reported in the paper. To refit the model on your computer, go to **Model** and select **As in the paper: all factors**. New posterior samples can shift the percentages slightly.
+
+| Built-in case | Observations and predictions | What to explore |
+|---|---|---|
+| Wenchuan landslides · GeoSVC | 1,807 slope units to 274,992 grid cells | Occurrence, number and covered fraction, with [factor contributions](images/07-contribution-wenchuan.png) |
+| Yangtze summer heatwaves · GeoSTVC | 471 observed cells over 44 summers to 47,100 cells per summer | Compare [heatwave probabilities](images/09-fine2-yangtze.png) across summers and [contributions through space and time](images/11-contribution-yangtze.png) |
+
+In version 26.12.6 the saved results matched the paper's tables to the reported precision in all 63 checks. [Guide for editors and reviewers](docs/for-reviewers.md) · [Desktop user manual](docs/user-manual.md)
 
 ## Citing FRESH
 
-When you use the program, or results made with it, please cite the paper it accompanies:
+When publishing results from FRESH, please cite the accompanying paper and credit your data sources.
 
 > Tang Z, Wang Z, Xie X, Tang X, Zhu Y, Huang X, Song Y, Wang N, Xu C, Wang C, Wang Z, Song C. FRESH: Fine-resolution evaluation of spatial hazards, from factor effects to occurrence, number, and size, in space and time. Manuscript, 2026.
 
-The sources of the data of the two cases are listed with each case on the Data page of the program and in the paper.
-
 ## License
 
-FRESH is free for academic research and teaching, including analyses that lead to publications, theses, and peer review. See [LICENSE](LICENSE) for the terms.
+FRESH is free for academic research, teaching and peer review. Commercial use and redistribution require prior written permission. See the [license](LICENSE).
 
-## The BSTVC family
-
-<img src="images/bstvc-logo.png" alt="BSTVC" width="44" align="left">
-
-FRESH is a member of the BSTVC family (Bayesian spatiotemporally varying coefficients). Official website: [bayesianstvc.github.io](https://bayesianstvc.github.io/). Questions and reports are welcome as [GitHub issues](https://github.com/bayesianstvc/FRESH/issues).
+[Desktop troubleshooting](docs/user-manual.md#9-messages-and-what-to-do) · [Ask a question or report a problem](https://github.com/bayesianstvc/FRESH/issues/new/choose) · [BSTVC website](https://bayesianstvc.github.io/)
